@@ -1,6 +1,6 @@
 # Bill Tracker – Checklist de Gastos
 
-Aplicación mensual para registrar gastos, marcarlos como pagados, filtrarlos por categoría o tags y analizar el presupuesto de forma visual.
+Aplicación para registrar gastos, marcarlos como pagados, filtrarlos por categoría o tags y analizar el presupuesto por día, semana, mes o rango personalizado.
 
 ## Ejecutar localmente
 
@@ -24,9 +24,9 @@ Los datos se guardan automáticamente en `localStorage`. La exportación genera 
 
 ## Funciones
 
-- Dashboard mensual con totales, progreso y checklist.
+- Dashboard por rango de fechas con totales, progreso y checklist.
 - Estados pagado, pendiente, vencido, programado y débito automático.
 - Categorías con color e icono, tags personalizados y filtros combinables.
 - Creación y edición de gastos, repetición y notas.
-- Calendario mensual, análisis por categoría y resumen por tag.
+- Análisis por categoría y resumen por tag para el período seleccionado.
 - Diseño responsive con sidebar en escritorio y navegación inferior en móvil.
