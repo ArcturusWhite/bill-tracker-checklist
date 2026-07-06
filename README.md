@@ -25,6 +25,8 @@ Los datos se guardan automáticamente en `localStorage`. La exportación genera 
 ## Funciones
 
 - Dashboard por rango de fechas con totales, progreso y checklist.
+- Montos decimales conservados y mostrados siempre con dos decimales.
+- Administración persistente de categorías: nombre, color, ícono y reasignación al eliminar.
 - Estados pagado, pendiente, vencido, programado y débito automático.
 - Categorías con color e icono, tags personalizados y filtros combinables.
 - Creación y edición de gastos, repetición y notas.
