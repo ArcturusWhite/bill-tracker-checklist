@@ -28,5 +28,6 @@ Los datos se guardan automáticamente en `localStorage`. La exportación genera 
 - Estados pagado, pendiente, vencido, programado y débito automático.
 - Categorías con color e icono, tags personalizados y filtros combinables.
 - Creación y edición de gastos, repetición y notas.
+- Eliminación segura de gastos con confirmación y actualización inmediata de los resúmenes.
 - Análisis por categoría y resumen por tag para el período seleccionado.
 - Diseño responsive con sidebar en escritorio y navegación inferior en móvil.
